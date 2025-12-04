@@ -1,0 +1,19 @@
+# Compiled executables
+HelloWorld
+HelloWorld_manual
+hello_mpi
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# macOS files
+.DS_Store
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
